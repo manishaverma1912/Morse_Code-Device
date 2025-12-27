@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Morse UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="screen">
+
+  <!-- ================= PAGE 1 ================= -->
+  <div id="page1" class="page active">
+
+    <div class="alphabet" id="alphabet"></div>
+
+    <div class="input-area">
+      <textarea id="nameInput" class="box" placeholder="ENTER YOUR NAME" readonly></textarea>
+      <textarea id="morseInput" class="box" placeholder="MORSE CODE" readonly></textarea>
+    </div>
+
+  </div>
+
+  <!-- ================= PAGE 2 ================= -->
+  <div id="page2" class="page">
+    <div class="input-area second">
+      <div class="box static" id="p2Name">NAME</div>
+      <div class="box static" id="p2Code">CODE</div>
+      <textarea id="p2InputMorse" class="box" placeholder="TYPE YOUR MORSE CODE HERE" readonly></textarea>
+    </div>
+  </div>
+
+  <!-- ================= FAIL POPUP ================= -->
+  <div id="failPopup" class="page">
+    <div class="input-area second">
+      <div class="box static">Attempt failed</div>
+      <div class="box static">Retry in <span id="retryCount">5</span></div>
+    </div>
+  </div>
+
+  <!-- ================= PAGE 3 ================= -->
+  <div id="page3" class="page">
+    <div class="input-area second">
+      <div class="box static">Failed! Your chance done.</div>
+      <div class="box static">Restarting in <span id="finalCount">5</span></div>
+    </div>
+  </div>
+
+  <!-- ================= PAGE 4 : SUCCESS ================= -->
+  <div id="page4" class="page">
+    <div class="input-area second">
+      <div class="box static">CONGRATULATIONS</div>
+      <div class="box static">YOU HAVE SUCCESSFULLY CREATED YOUR MORSE CODE</div>
+
+      <div class="box static qr">
+        <img id="qrImage" style="width:180px">
+        <div style="margin-top:10px;font-size:16px">
+          SCAN TO DOWNLOAD YOUR CERTIFICATE
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

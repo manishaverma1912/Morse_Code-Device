@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Certificate</title>
+<style>
+body {
+  margin: 0;
+  background: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.cert {
+  width: 1200px;
+  height: 850px;
+  background: url("certificate-bg.png") no-repeat center;
+  background-size: cover;
+  position: relative;
+  font-family: "Times New Roman", serif;
+}
+
+.name {
+  position: absolute;
+  top: 360px;
+  width: 100%;
+  text-align: center;
+  font-size: 46px;
+  font-weight: bold;
+  color: #2c5d7d;
+}
+</style>
+</head>
+<body>
+
+<div class="cert">
+  <div class="name" id="username">NAME</div>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("username").innerText =
+  params.get("name") || "Participant";
+
+setTimeout(() => window.print(), 800);
+</script>
+
+</body>
+</html>
